@@ -1,0 +1,13 @@
+node_modules/
+.expo/
+dist/
+*.jks
+*.keystore
+*.p8
+*.p12
+*.cer
+*.mobileprovision
+*.orig.*
+web-build/
+.env
+.env.local
